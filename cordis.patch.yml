@@ -1,0 +1,5 @@
+# Patch layer for @local/zenproxy.
+# The row id is also the Settings namespace the Plugins page opens for it.
+- insert:
+    - id: zenproxy
+      name: '@local/zenproxy'

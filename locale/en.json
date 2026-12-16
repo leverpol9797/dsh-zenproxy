@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Zen proxy gateway",
+    "description": "Runs the local zen-proxy gateway beside the Harness and exposes it as a `zenproxy` tool for status, models, tests, config and logs. A provider route in llm-pi-ai can then serve the free Zen models through it."
+  }
+}
